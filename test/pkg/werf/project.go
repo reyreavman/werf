@@ -92,6 +92,10 @@ type KubeRunOptions struct {
 	Image   string
 }
 
+type StagesCopyOptions struct {
+	CommonOptions
+}
+
 type KubeCtlOptions struct {
 	CommonOptions
 }
